@@ -1,0 +1,34 @@
+# =============================================================================
+# PROYECTO       : Agente de chat de Duda Razonable
+# ARCHIVO        : .gitignore
+# COMPONENTE     : Configuración de Git
+# OBJETIVO       : Excluir artefactos locales y configuración sensible.
+#
+# AUTOR          : Vladmir Molleapasa
+# DESARROLLO     : CLAUDE CODE
+#
+# FECHA CREACIÓN : 2026-12-23
+# ÚLTIMA REVISIÓN: 2026-12-23
+# VERSIÓN        : 0.1.0
+#
+# TAREA          : CHAT-001
+# REQUERIMIENTOS : RNF-01 y RNF-05 (parciales)
+# EXPERIMENTO    : No aplica
+#
+# ENTRADAS       : Rutas del checkout
+# SALIDAS        : Rutas no versionadas
+# DEPENDENCIAS   : Git
+# RESTRICCIONES  : No sustituye la revisión staged
+#
+# HISTORIAL DE MODIFICACIONES
+# -----------------------------------------------------------------------------
+# Fecha       Versión   Autor        Descripción
+# 2026-12-23  0.1.0     Claude Code  Creación inicial del componente.
+# =============================================================================
+# Artefactos de Python
+__pycache__/
+*.py[cod]
+# Entorno virtual local
+.venv/
+# Variables locales que podrían contener secretos
+.env
