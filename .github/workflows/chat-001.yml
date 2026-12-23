@@ -1,0 +1,57 @@
+# =============================================================================
+# PROYECTO       : Agente de chat de Duda Razonable
+# ARCHIVO        : chat-001.yml
+# COMPONENTE     : Integración continua
+# OBJETIVO       : Ejecutar pruebas y arranque en la referencia propuesta.
+#
+# AUTOR          : Vladmir Molleapasa
+# DESARROLLO     : CLAUDE CODE
+#
+# FECHA CREACIÓN : 2026-12-23
+# ÚLTIMA REVISIÓN: 2026-12-23
+# VERSIÓN        : 0.1.0
+#
+# TAREA          : CHAT-001
+# REQUERIMIENTOS : RNF-01 y RNF-05 (parciales)
+# EXPERIMENTO    : No aplica
+#
+# ENTRADAS       : Commit de cabecera de la PR
+# SALIDAS        : Estado de CI y registro
+# DEPENDENCIAS   : GitHub Actions, actions/checkout y actions/setup-python
+# RESTRICCIONES  : Sin secretos, paquetes adicionales ni apertura de GUI
+#
+# HISTORIAL DE MODIFICACIONES
+# -----------------------------------------------------------------------------
+# Fecha       Versión   Autor        Descripción
+# 2026-12-23  0.1.0     Claude Code  Creación inicial del componente.
+# =============================================================================
+name: CHAT-001 fundamentos
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  fundamentos:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      # Se prueba el commit candidato, no la fusión temporal que crea GitHub.
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          architecture: x64
+      - name: Identidad del candidato
+        run: git rev-parse HEAD
+      - name: Pruebas de fundamentos
+        run: python -m unittest discover -s tests -p test_fundamentos.py -v
+      # Falla si Tkinter no es importable; no acredita apertura de ventana.
+      - name: Arranque
+        run: python main.py
