@@ -1,6 +1,6 @@
-# CHAT-001 — Fundamentos ejecutables del cliente (encargo preparado)
+# CHAT-001 — Fundamentos ejecutables del cliente (encargo autorizado)
 
-Rol: Codex. Estado: PENDIENTE DE AUTORIZACIÓN. No ejecutar hasta que Dirección apruebe GOV-001 en la rama permanente gov/GOV-001-inicializacion y autorice expresamente CHAT-001. No fusionar gobierno con main. Luego fijar SHA de main y crear dev/CHAT-001-fundamentos. Leer AGENTS.md, PROTOCOL.md, SECURITY.md, CODING_STANDARDS.md, STATUS.md y docs/arquitectura.md en gov/GOV-001-inicializacion, con el SHA de gobierno indicado por Coordinación. Crear rama técnica desde main; no copiar los documentos de gobierno a dicha rama. RNF-01 y RNF-05 parciales; sin RF funcionales ni experimento documental.
+Rol: Codex. Estado: AUTORIZADO el 2026-12-23 tras aprobación de GOV-001 en la rama permanente gov/GOV-001-inicializacion; ver agents/tasks/GOV-001/approval.md. No fusionar gobierno con main. Verificar SHA de main (base inicial 6cfd6eb18cca8659520f113baa5d2f1c315de9c3) y crear dev/CHAT-001-fundamentos. Leer AGENTS.md, PROTOCOL.md, SECURITY.md, CODING_STANDARDS.md, STATUS.md y docs/arquitectura.md en gov/GOV-001-inicializacion, con el SHA de gobierno indicado por Coordinación. Crear rama técnica desde main; no copiar los documentos de gobierno a dicha rama. RNF-01 y RNF-05 parciales; sin RF funcionales ni experimento documental.
 
 ## Objetivo
 Obtener un arranque mínimo ejecutable del proyecto y pruebas de fundamentos, sin implementar la maqueta ni comunicación API.

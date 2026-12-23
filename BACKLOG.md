@@ -1,6 +1,6 @@
 # Backlog técnico del frontend
 
-IDs estables; estado vigente en STATUS.md. Tareas futuras propuestas, no autorizadas por anticipado. RF/RNF identificados en docs/requisitos.md; no son numeración del RIN institucional.
+IDs estables; estado vigente en STATUS.md. GOV-001 aprobado y cerrado documentalmente, CHAT-001 autorizado el 2026-12-23; CHAT-002 y posteriores pendientes, no autorizados por anticipado. RF/RNF identificados en docs/requisitos.md; no son numeración del RIN institucional.
 
 | ID | Alcance y entregable | Dependencia | RF/RNF |
 |---|---|---|---|

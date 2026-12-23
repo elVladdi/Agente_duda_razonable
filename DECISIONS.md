@@ -6,7 +6,7 @@
 | ADR-002 | Clean Architecture de cuatro capas; conservar directorios existentes, dependencia hacia el interior, composición en punto de entrada | Directriz de Dirección |
 | ADR-003 | Python/Tkinter como objetivo de prototipo de escritorio; lanzamiento institucional exacto pendiente | Directriz técnica; integración pendiente |
 | ADR-004 | ChatGPT coordinación, Codex desarrollo, GitHub Copilot auditor, Dirección VMG aprueba | Directriz de Dirección |
-| ADR-005 | Aplicar protocolo con rama/PR, evidencia, auditoría, aprobación y estándar VMG del principal | Propuesta GOV-001 pendiente de integración |
+| ADR-005 | Aplicar protocolo con rama/PR, evidencia, auditoría, aprobación y estándar VMG del principal | Aprobado por Dirección el 2026-12-23; sin integración a main |
 | ADR-006 | Maqueta visual revisable en CHAT-002 y prototipo interactivo simulado en CHAT-004; no esperar backend | Propuesta aceptada para planificación; detalle visual por aprobar |
 | ADR-007 | Python 3.11/Windows x64 como referencia a verificar; preferir biblioteca estándar, ejecución inicial sin Internet, sin instalar dependencias no autorizadas | Propuesta |
 | ADR-008 | Configuración externa, sin persistencia de conversaciones y archivos sensibles por defecto; API real solo a destino autorizado; validación real exclusivamente por Dirección | Propuesta/protección operativa |
