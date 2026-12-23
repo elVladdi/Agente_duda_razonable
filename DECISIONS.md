@@ -17,3 +17,6 @@
 | ADR-013 | Dirección confirmó módulo institucional WEB; el stack y mecanismo de integración están en averiguación. Evaluar frontend web (HTML/CSS/JS o tecnología institucional, por confirmar). No fusionar la maqueta Tkinter mientras se decide; preservar rama, auditoría y cuatro capas. No migrar, retirar código previo ni elegir framework anticipadamente. | Contexto confirmado, decisión tecnológica pendiente de Dirección, 2026-12-23 |
 
 Fuente de metodología: repositorio elVladdi/duda_razonble, rama experimental/vlm-direct a f37a2b84b3c90153b5f886f2bc2b3a92e9a22208 (AGENTS, PROTOCOL, CODING_STANDARDS), y main a d474d00557e12e5b1b7356d63925b832941afc2e (gobernanza). No copiar decisiones de motor, métricas ni cronograma al frontend. Cada futura ADR registra contexto, opciones, razón, efecto, fecha y aprobador real.
+
+## Confirmación de contexto ADR-013 — 2026-12-23
+Dirección indicó: «No usa angular, solo JSP, HTML, JavaScript». La tecnología del módulo queda informada como JSP/HTML/JavaScript sin Angular. Coordinación propone frontend web sin framework, servido/incluido posteriormente desde JSP; JSP/servidor institucional fuera de la maqueta local. Ver docs/transicion-web.md. No se presumen versiones, compatibilidad de navegador, contrato, autenticación, ni aprobación de migración; mantener PR #3 abierta y no fusionar mientras Dirección decide.
