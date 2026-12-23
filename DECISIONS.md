@@ -1,0 +1,15 @@
+# Decisiones arquitectónicas
+
+| ID | Decisión | Estado |
+|---|---|---|
+| ADR-001 | Este repositorio contiene exclusivamente frontend del chat y adaptadores cliente REST; motor y backend fuera del alcance | Directriz de Dirección |
+| ADR-002 | Clean Architecture de cuatro capas; conservar directorios existentes, dependencia hacia el interior, composición en punto de entrada | Directriz de Dirección |
+| ADR-003 | Python/Tkinter como objetivo de prototipo de escritorio; lanzamiento institucional exacto pendiente | Directriz técnica; integración pendiente |
+| ADR-004 | ChatGPT coordinación, Codex desarrollo, GitHub Copilot auditor, Dirección VMG aprueba | Directriz de Dirección |
+| ADR-005 | Aplicar protocolo con rama/PR, evidencia, auditoría, aprobación y estándar VMG del principal | Propuesta GOV-001 pendiente de integración |
+| ADR-006 | Maqueta visual revisable en CHAT-002 y prototipo interactivo simulado en CHAT-004; no esperar backend | Propuesta aceptada para planificación; detalle visual por aprobar |
+| ADR-007 | Python 3.11/Windows x64 como referencia a verificar; preferir biblioteca estándar, ejecución inicial sin Internet, sin instalar dependencias no autorizadas | Propuesta |
+| ADR-008 | Configuración externa, sin persistencia de conversaciones y archivos sensibles por defecto; API real solo a destino autorizado; validación real exclusivamente por Dirección | Propuesta/protección operativa |
+| ADR-009 | Contrato institucional de API, autenticación, contexto, límites, cancelación, streaming y mecanismo de integración no se inventan | Pendiente de información autorizada |
+
+Fuente de metodología: repositorio elVladdi/duda_razonble, rama experimental/vlm-direct a f37a2b84b3c90153b5f886f2bc2b3a92e9a22208 (AGENTS, PROTOCOL, CODING_STANDARDS), y main a d474d00557e12e5b1b7356d63925b832941afc2e (gobernanza). No copiar decisiones de motor, métricas ni cronograma al frontend. Cada futura ADR registra contexto, opciones, razón, efecto, fecha y aprobador real.

@@ -1,0 +1,16 @@
+# Protocolo de trabajo y comunicación
+
+1. Coordinación registra un encargo con ID, objetivo, alcance, requisitos, rutas permitidas, dependencias, pruebas, criterios y exclusiones en agents/tasks/<ID>/prompt.md. Dirección autoriza explícitamente.
+2. Codex lee AGENTS.md, el encargo y las referencias aplicables, comprueba main y crea dev/<ID>-<slug>. No iniciar código no autorizado. Commits pequeños con ID; revisar staged, datos y secreto antes de publicar.
+3. Desarrollo ejecuta pruebas focalizadas, prepara entrega reproducible (comando, plataforma, versiones, resultado, limitaciones), documenta código según VMG, abre PR hacia main y registra response.md, ramas, SHA técnico, evidencia CI y PR. No se autoaprueba ni fusiona.
+4. Coordinación verifica identidad del candidato, delta de rutas, pruebas, CI, documentación, riesgos y limitaciones. Registra audit-prompt.md, fijando SHA técnico y criterios. Si falta evidencia, solicita la mínima necesaria.
+5. Copilot audita independientemente; inspecciona alcance, diff, pruebas, arquitectura, seguridad y documentación. Distingue ejecución, inspección y evidencia reutilizada. Registra audit-response.md o referencia verificable a informe en rama audit/<ID>-<slug>; indica severidad, impacto, ruta/línea/SHA, evidencia, criterio de cierre y dictamen CONFORME, CONFORME CON OBSERVACIONES NO BLOQUEANTES o NO CONFORME. No corrige código ni fusiona.
+6. Si existen hallazgos bloqueantes: coordinación consolida correction-NN-prompt.md; Codex corrige solo hallazgos, documenta correction-NN-response.md; Copilot revalida el delta y regresiones afectadas (correction-NN-audit-prompt.md y correction-NN-audit-response.md). No reabrir componentes conformes sin riesgo concreto.
+7. Dirección realiza validación funcional en entorno autorizado, cuando aplique. Coordinación distingue conformidad técnica de validación funcional, registro de aprobación humana y cierre integrado. Dirección autoriza fusión; registrar approval.md. Actualizar STATUS.md, BACKLOG.md, TRACEABILITY.md y decisiones pertinentes. Solo integrar con autorización expresa y candidato idéntico a lo auditado o delta revalidado.
+8. Para cada nuevo chat: rol, repo, rama/SHA y ruta del prompt. Git es fuente de verdad, nunca depender de memoria de sesiones.
+
+## Eficiencia y estados
+Pendiente → autorizada → desarrollo → revisión → auditoría → corrección/revalidación (si aplica) → conformidad técnica → validación funcional (si aplica) → aprobación Dirección → integración/cierre. Bloqueada puede interrumpir. GOV documental puede omitir ejecución funcional si se justifica. Mantener alcance acotado; agrupar solo actividades estrechamente relacionadas; reutilizar CI del mismo SHA técnico; no duplicar informes o suites sin justificación; registrar deuda no bloqueante. CI en las PR de código, identidad del checkout y comandos verificables; no afirmar que una prueba o instalación se ejecutó cuando no existe evidencia.
+
+## Registro
+Guardar únicamente prompts/respuestas publicables, no razonamiento privado. Redactar datos sensibles y referenciar canal institucional. La gobernanza se integra por PR con aprobación explícita; no imponer criterios retroactivos ni editar registros históricos. Dirección aprueba cambios de alcance y de estándares.

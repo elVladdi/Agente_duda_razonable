@@ -1,0 +1,22 @@
+# CHAT-001 — Fundamentos ejecutables del cliente (encargo preparado)
+
+Rol: Codex. Estado: PENDIENTE DE AUTORIZACIÓN. No ejecutar hasta que Dirección apruebe/integre GOV-001 en main y autorice expresamente CHAT-001. Luego fijar SHA de main y crear dev/CHAT-001-fundamentos. Leer AGENTS.md, PROTOCOL.md, SECURITY.md, CODING_STANDARDS.md, STATUS.md y docs/arquitectura.md. RNF-01 y RNF-05 parciales; sin RF funcionales ni experimento documental.
+
+## Objetivo
+Obtener un arranque mínimo ejecutable del proyecto y pruebas de fundamentos, sin implementar la maqueta ni comunicación API.
+
+## Alcance y criterios de aceptación
+- Preservar los 13 directorios técnicos. Preparar un punto de entrada mínimo (main.py) verificable por CLI, con diagnóstico claro de intérprete y disponibilidad de Tkinter; no abrir una GUI real o exigir pantalla para pruebas de fundamentos. Diferenciar importación de Tkinter de apertura real. Sin lógica de chat ni red.
+- Referencia propuesta Python 3.11/Windows x64; comprobar entorno disponible y registrar versiones reales, no cambiar intérpretes o instalar dependencias sin autorización. Preferir biblioteca estándar y unittest. Si Tkinter no está instalado en entorno de prueba, informar bloqueo/limitación sin ocultarlo ni instalarlo por iniciativa propia.
+- Definir inicialización de paquetes solo donde sea necesaria y conservar dependencias hacia el interior. Preparar mínima prueba de importación/arranque y resultado/diagnóstico negativo mediante sustitución de dependencia si procede. No crear módulos de negocio vacíos para completar taxonomía.
+- Documentar comandos de ejecución, pruebas y forma de uso en VS Code/F5 cuando proceda, plataforma y limitaciones. No afirmar disponibilidad de pantalla, Tkinter real, funcionamiento en laboratorio, ni instalación offline sin evidencia. Preparar CI mínima reproducible para pruebas en PR; no descargar modelos ni usar credenciales/datos reales. Si CI no está disponible informar.
+- Cumplir encabezado oficial, docstrings, tipado, bloques VMG pertinentes y comentarios en español. No modificar criterios de gobierno.
+
+## Rutas permitidas
+main.py; __init__.py estrictamente necesarios dentro de los 13 directorios existentes (no nuevos subdirectorios técnicos); tests/test_fundamentos.py y __init__.py si necesario; .gitignore; .github/workflows/chat-001.yml si CI disponible; docs/fundamentos.md; agents/tasks/CHAT-001/response.md. Conservar .gitkeep y README. No introducir otras rutas ni dependencias sin autorización. Configuración F5 solo documentada en esta tarea, no crear perfil salvo aprobación posterior.
+
+## Evidencia y entrega
+Ejecutar únicamente smoke y pruebas directamente relacionadas, por ejemplo python main.py y python -m unittest discover -s tests -p test_fundamentos.py -v, adaptando y registrando comandos realmente aplicados. Revisión staged y arquitectura/documentación. Abrir PR a main sin fusionar; registrar fecha, entorno, cambios, archivos, pruebas/comandos, resultado, limitaciones, SHA técnico, PR y estado CI en response.md. No crear aprobación ni informe de auditoría en nombre de Copilot.
+
+## Exclusiones
+No implementar ícono ni maqueta (CHAT-002), entidades funcionales (CHAT-003), conversaciones/prompts (CHAT-004), REST, adjuntos, Markdown, descargas, backend, inferencia, ni instalar dependencias. No usar expedientes o datos reales. No iniciar CHAT-002.
