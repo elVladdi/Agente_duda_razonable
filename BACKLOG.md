@@ -5,7 +5,7 @@ IDs estables; estado vigente en STATUS.md. Tareas futuras propuestas, no autoriz
 | ID | Alcance y entregable | Dependencia | RF/RNF |
 |---|---|---|---|
 | GOV-001 | Gobierno, roles, arquitectura, requisitos, backlog y primer encargo | Inicialización | Habilitante |
-| CHAT-001 | Punto de entrada mínimo, ambiente Python, prueba de arranque y guía | GOV-001 aprobado/integrado | RNF-01, RNF-05 parcial |
+| CHAT-001 | Punto de entrada mínimo, ambiente Python, prueba de arranque y guía | GOV-001 aprobado en rama de gobierno | RNF-01, RNF-05 parcial |
 | CHAT-002 | Lanzador con ícono y maqueta gráfica completa: ventana, historial visual, prompts, caja, adjuntar, enviar, descargar, estado; sin API | CHAT-001 | RF-01–04,08,09,11 parcial |
 | CHAT-003 | Entidades, reglas propias del chat, puertos y casos de uso mínimos | CHAT-002 | RF-02–06,08–11 parcial; RNF-01 |
 | CHAT-004 | Prototipo interactivo Tkinter; conversación, prompts editables antes del envío, adaptador simulado explícito y estados | CHAT-003 | RF-02–04,10,11; RNF-02 parcial |

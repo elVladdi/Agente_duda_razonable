@@ -4,7 +4,7 @@ Objetivo: frontend independiente del servicio de evaluación documental, con ent
 
 | Tramo | Tareas | Hito |
 |---|---|---|
-| Gobierno | GOV-001 | Alcance, roles, arquitectura, requisitos y backlog aprobados |
+| Gobierno | GOV-001 | Alcance, roles, arquitectura, requisitos y backlog aprobados en rama permanente de gobierno, sin fusión a main |
 | Fundamentos | CHAT-001 | Punto de entrada reproducible, pruebas iniciales |
 | Maqueta | CHAT-002 | Lanzador/ícono y maqueta visual completa en Tkinter; validación visual temprana |
 | Comportamiento independiente | CHAT-003–004 | Núcleo desacoplado y prototipo interactivo con prompts y respuestas simuladas identificadas |

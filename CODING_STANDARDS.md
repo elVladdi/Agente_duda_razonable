@@ -13,6 +13,9 @@ Usar templates/header_python.txt. AUTOR: Vladmir Molleapasa. DESARROLLO: CODEX s
 ## Patrón VMG: documentación interna
 Las funciones extensas y de orquestación deben dividir el cuerpo en etapas visibles y numeradas en orden de ejecución, con separadores y encabezados descriptivos. Explicar qué, por qué, datos, resultado y límites de cada bloque. Señalar expresamente la instrucción de lectura, validación, construcción de solicitud/prompt, envío HTTP, recepción, render Markdown, descarga, manejo de error y trazabilidad allí donde exista. No repetir sintaxis trivial ni inventar garantías. Ejemplo de bloque: 1. VALIDACIÓN DE ENTRADA — comprobar restricciones antes de efectuar una operación externa. En pruebas, explicar configuración, acción, aserciones, negativas y lo que efectivamente se acredita. Auxiliares triviales: docstring preciso, sin bloques artificiales.
 
+## Ubicación del estándar
+La plantilla, guía de arquitectura, guías de desarrollo y registros de comprobación se mantienen en gov/GOV-001-inicializacion, separados del entregable. Los encabezados, docstrings y comentarios VMG propios del código permanecen dentro de los archivos técnicos, sin copiar documentos de gobernanza a main. Referenciar rutas con rama/SHA cuando se necesite consultar una guía.
+
 ## Diseño y aceptación
 - Dependencia hacia el interior; composición explícita e interfaces mínimas. Preferir soluciones simples, sustituibles y biblioteca estándar; no introducir abstracciones por anticipación.
 - UI y transporte separados; actualizaciones de widgets desde el hilo de UI; no bloquear la interacción durante comunicación o procesamiento de archivos.
