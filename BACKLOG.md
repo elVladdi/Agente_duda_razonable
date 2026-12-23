@@ -1,6 +1,6 @@
 # Backlog técnico del frontend
 
-IDs estables; estado vigente en STATUS.md. GOV-001 aprobado y cerrado documentalmente, CHAT-001 autorizado el 2026-12-23; CHAT-002 y posteriores pendientes, no autorizados por anticipado. RF/RNF identificados en docs/requisitos.md; no son numeración del RIN institucional.
+IDs estables; estado vigente en STATUS.md. GOV-001 aprobado y cerrado documentalmente, CHAT-001 técnicamente conforme con observaciones no bloqueantes (2026-12-23), pendiente aprobación de Dirección; CHAT-002 y posteriores pendientes, no autorizados por anticipado. RF/RNF identificados en docs/requisitos.md; no son numeración del RIN institucional.
 
 | ID | Alcance y entregable | Dependencia | RF/RNF |
 |---|---|---|---|
@@ -18,3 +18,9 @@ IDs estables; estado vigente en STATUS.md. GOV-001 aprobado y cerrado documental
 | CHAT-011 | Validación integral, documentación, pruebas de aceptación y transferencia | CHAT-010 | Todos según evidencia |
 
 CHAT-002 debe permitir revisión visual de la maqueta por Dirección; controles no implementados estarán claramente deshabilitados o señalados. CHAT-004 no es conexión real: no utilizar datos reservados ni modelos. La selección de tecnologías y despliegue no se presumen.
+
+## Observaciones no bloqueantes registradas
+| ID | Riesgo | Tratamiento propuesto (no autorizado automáticamente) |
+|---|---|---|
+| OBSCHAT001-01 | Bajo: versiones mayores de acciones CI y etiquetas móviles del entorno pueden cambiar | Evaluar fijación SHA y política de actualización en endurecimiento CI, preferentemente CHAT-009 o encargo habilitante aprobado |
+| OBSCHAT001-02 | Bajo: visualización de tildes en consola Windows CI | Revisar codificación cuando sea necesaria para UX/operación, con alcance aprobado; no corrección de CHAT-001 |
