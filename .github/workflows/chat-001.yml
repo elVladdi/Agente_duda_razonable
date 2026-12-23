@@ -9,9 +9,9 @@
 #
 # FECHA CREACIÓN : 2026-12-23
 # ÚLTIMA REVISIÓN: 2026-12-23
-# VERSIÓN        : 0.1.0
+# VERSIÓN        : 0.2.0
 #
-# TAREA          : CHAT-001
+# TAREA          : CHAT-001, CHAT-002
 # REQUERIMIENTOS : RNF-01 y RNF-05 (parciales)
 # EXPERIMENTO    : No aplica
 #
@@ -24,8 +24,9 @@
 # -----------------------------------------------------------------------------
 # Fecha       Versión   Autor        Descripción
 # 2026-12-23  0.1.0     Claude Code  Creación inicial del componente.
+# 2026-12-23  0.2.0     Claude Code  Ejecuta todas las pruebas de tests (CHAT-002).
 # =============================================================================
-name: CHAT-001 fundamentos
+name: Pruebas del cliente
 
 on:
   pull_request:
@@ -50,8 +51,8 @@ jobs:
           architecture: x64
       - name: Identidad del candidato
         run: git rev-parse HEAD
-      - name: Pruebas de fundamentos
-        run: python -m unittest discover -s tests -p test_fundamentos.py -v
+      - name: Pruebas sin pantalla
+        run: python -m unittest discover -s tests -v
       # Falla si Tkinter no es importable; no acredita apertura de ventana.
       - name: Arranque
         run: python main.py
