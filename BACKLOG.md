@@ -1,6 +1,6 @@
 # Backlog técnico del frontend
 
-IDs estables; estado vigente en STATUS.md. GOV-001 aprobado y cerrado documentalmente, CHAT-001 aprobado, integrado y cerrado (2026-12-23); CHAT-002 autorizado; CHAT-003 y posteriores pendientes, no autorizados por anticipado. RF/RNF identificados en docs/requisitos.md; no son numeración del RIN institucional.
+IDs estables; estado vigente en STATUS.md. GOV-001 aprobado y cerrado documentalmente, CHAT-001 aprobado, integrado y cerrado (2026-12-23); CHAT-002/Tkinter conforme técnicamente con observaciones no bloqueantes, PR #3 sin fusión y continuación suspendida mientras se confirma stack del módulo SUNAT web; CHAT-003 y posteriores pendientes, no autorizados por anticipado. El backlog original se conserva como antecedente hasta decisión de arquitectura; no ejecutar nuevas tareas. RF/RNF identificados en docs/requisitos.md; no son numeración del RIN institucional.
 
 | ID | Alcance y entregable | Dependencia | RF/RNF |
 |---|---|---|---|
@@ -24,3 +24,5 @@ CHAT-002 debe permitir revisión visual de la maqueta por Dirección; controles 
 |---|---|---|
 | OBSCHAT001-01 | Bajo: versiones mayores de acciones CI y etiquetas móviles del entorno pueden cambiar | Evaluar fijación SHA y política de actualización en endurecimiento CI, preferentemente CHAT-009 o encargo habilitante aprobado |
 | OBSCHAT001-02 | Bajo: visualización de tildes en consola Windows CI | Revisar codificación cuando sea necesaria para UX/operación, con alcance aprobado; no corrección de CHAT-001 |
+| OBSCHAT002-01 | Riesgo de recorte/legibilidad en Tkinter y escalado DPI, no observado | Validación visual solo si se retoma prototipo desktop; para web definir evaluación de redimensionamiento/zoom en encargo propio, no certificar por este dictamen |
+| OBSCHAT002-02 | Baja: documentación VMG por etapas no completa en algunas funciones extensas | Aplicar precisión VMG cuando se intervenga el código; conservar criterio para el futuro stack; sin corrección inmediata de la rama Tkinter |
