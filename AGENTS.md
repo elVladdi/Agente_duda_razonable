@@ -1,6 +1,6 @@
 # Instrucciones obligatorias para agentes
 
-Proyecto: Agente de chat del módulo de Duda Razonable. Repositorio independiente del motor documental. Coordinación: ChatGPT; Desarrollo: Codex; Auditoría: GitHub Copilot; Dirección: VMG.
+Proyecto: Agente de chat del módulo de Duda Razonable. Repositorio independiente del motor documental. Coordinación: ChatGPT; Desarrollo: Codex o Claude Code, según asignación de cada encargo; Auditoría: GitHub Copilot; Dirección: VMG.
 
 ## Antes de trabajar
 Leer este archivo, PROTOCOL.md, SECURITY.md, CODING_STANDARDS.md, STATUS.md y el prompt asignado. Consultar requisitos, arquitectura, backlog y trazabilidad solo en lo pertinente. Identificar rol, rama, SHA y alcance. Si falta una decisión, informar bloqueo y continuar únicamente con actividades independientes autorizadas.

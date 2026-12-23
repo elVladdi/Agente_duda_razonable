@@ -15,3 +15,6 @@ Fuente: docs/requisitos.md. Cobertura inicial cero; la asociación indica planif
 | RNF-02,03,04 | CHAT-004–010 | UI responsiva, seguridad, configuración y contrato |
 
 Al cerrar cada tarea: ID, requisitos cubiertos parcial/total y exclusiones, rutas, comandos/pruebas y resultados, SHA técnico, CI/PR, dictamen de Copilot, validación y aprobación humana. No atribuir RF a un esqueleto ni confundir simulación con integración real. Cada registro queda versionado.
+
+## CHAT-001 — Evidencia en revisión
+Candidato 789983dde8c3f6fc11281f145df6a13d9fb8d149, PR #2, main base 6cfd6eb18cca8659520f113baa5d2f1c315de9c3. RNF-01/05: evidencia parcial habilitante (punto de entrada CLI, estructura preservada, documentación y pruebas) sin RF funcionales, sin implementación de capas ni certificación de portabilidad. CI 51393709280/job 158794686890: 3/3, arranque 0, Python Windows 3.11.9 con Tk 8.6 importable. Entrega 7295c124da6eb282b71e10a19ddae8d2d9ed4f72; auditoría y aprobación de cierre pendientes. Ver response.md y coordinator-review-01.md de CHAT-001. No declarar cobertura aprobada todavía.

@@ -1,0 +1,18 @@
+# CHAT-001 — Revisión de Coordinación 01
+
+Fecha: 2026-12-23. Rol: Coordinación ChatGPT. Recibida entrega de Claude Code. SHA técnico 789983dde8c3f6fc11281f145df6a13d9fb8d149; base 6cfd6eb18cca8659520f113baa5d2f1c315de9c3; PR #2 abierta, sin fusión y sin conflictos al consultar. Gobierno del encargo 10f2f19e61c890e359c3411200b1b56c42ba498f; entrega documental 7295c124da6eb282b71e10a19ddae8d2d9ed4f72. No se emite dictamen de auditoría ni aprobación de código.
+
+## 1. Identidad y alcance
+Coordinación consultó ramas, PR, diff y árboles completos no truncados. Delta de PR: un commit, cuatro archivos añadidos (.github/workflows/chat-001.yml, .gitignore, main.py, tests/test_fundamentos.py), ninguna modificación/eliminación de blobs existentes. README y 13 .gitkeep idénticos, todos los directorios técnicos conservados; árbol tests cambia por prueba nueva. Ningún archivo de gobernanza en PR técnica. Delta de gobierno desde 10f2f19 solo dos archivos permitidos: agents/tasks/CHAT-001/response.md y docs/fundamentos.md, un commit. main permanece en base original. No hay código de interfaz, API ni capas de negocio. Rutas permitidas respetadas en ambos deltas.
+
+## 2. Evidencia reutilizable
+CI https://github.com/elVladdi/Agente_duda_razonable/actions/runs/51393709280/job/158794686890: run y job completed/success, nueve pasos success. Workflow fija checkout a github.event.pull_request.head.sha con persist-credentials false; logs corroboran checkout y git rev-parse HEAD exactamente 789983dde8c3f6fc11281f145df6a13d9fb8d149. CPython 3.11.9, Windows AMD64, prueba test_arranque_real_por_cli, test_tkinter_ausente, test_tkinter_importable_sin_abrir_ventana: 3/3 en 0.389 s, OK. python main.py imprime Tk 8.6 importable y fundamentos disponibles, paso exitoso, no ventana. Los resultados locales Linux Python 3.11.18 y 3.13.18 (3/3 y salida 1 sin Tkinter) son reportados por Desarrollo, no ejecutados nuevamente por Coordinación. No instalar ni repetir CI o suites; Copilot puede reutilizar esta evidencia comprobada. Importación no garantiza GUI, F5, laboratorio u operación offline.
+
+## 3. Observaciones y decisiones
+- Asignación real: encabezados y registro indican CLAUDE CODE, no se debe cambiar falsamente a CODEX. Dirección respondió «Autorizo también a Claude Code para tareas futuras» a consulta de ratificación; se registra ADR-011. Codex o Claude Code según cada encargo, no delegación simultánea ni autorización de nuevas tareas por sí sola. Copilot sigue auditor.
+- Encabezados VMG: conservar el estándar vigente completo, incluso configuración comentable; la propuesta de reducirlos es mejora futura sujeta a autorización expresa de Dirección, no un hallazgo ni una condición retroactiva de CHAT-001. El costo de tokens se controla con encargos/delta y reutilización de evidencia, no suprimiendo documentación aprobada.
+- Python 3.11 es referencia propuesta, no mínimo obligatorio. No exigir un rechazo de otras versiones en esta tarea. Recomendar adoptar línea 3.11.x Windows x64 tras confirmar el intérprete real y disponibilidad de Tkinter en equipo objetivo; no fijar compilación exacta ni instalar nada anticipadamente. 
+- Codificación de tildes en logs CI y acciones por versión mayor: reportadas por Desarrollo; evaluar impacto material dentro de alcance; no solicitar de oficio correcciones estilísticas ni ampliación. Mantener límites explícitos.
+- Revisión de Coordinación: sin desvío de rutas material observado, candidato apto para entrar a auditoría focalizada. La independencia y el dictamen corresponden a Copilot. No se afirma conformidad definitiva, validación funcional real ni aprobación de merge.
+
+Siguiente: auditoría independiente según audit-prompt.md, únicamente CHAT-001 y SHA fijo. No iniciar CHAT-002.
